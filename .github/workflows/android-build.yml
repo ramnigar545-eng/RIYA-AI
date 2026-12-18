@@ -1,3 +1,4 @@
+
 name: RIYA AI Android Build
 
 on:
@@ -37,7 +38,7 @@ jobs:
           gradle assembleDebug
           gradle bundleRelease
 
-            - name: Upload APK and AAB
+      - name: Upload APK and AAB
         uses: actions/upload-artifact@v4
         with:
           name: RIYA-AI-Build
@@ -46,3 +47,4 @@ jobs:
             app/build/outputs/bundle/release/*.aab
           if-no-files-found: error
           retention-days: 30
+
